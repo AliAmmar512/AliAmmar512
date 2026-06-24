@@ -1,5 +1,5 @@
 <h1 align="center">Ali Ammar</h1>
-<h3 align="center">Software Engineer | AI/ML Specialist | Data Analytics</h3>
+<h3 align="center">Software Engineer | AI/ML | Data Analytics</h3>
 
 <p align="center">
   <a href="https://github.com/AliAmmar512">
@@ -174,7 +174,7 @@ Additional coursework and implementations:
 
 ### 📬 Get In Touch
 
-- **Email:** your_email@gmail.com
+- **Email:** syedmuhammadaliammar79@gmail.com
 - **GitHub:** [@AliAmmar512](https://github.com/AliAmmar512)
 - **Location:** Taxila, Pakistan
 
