@@ -162,14 +162,6 @@ Additional coursework and implementations:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
-
-### 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AliAmmar512&show_icons=true&theme=nord&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliAmmar512&layout=compact&theme=nord&hide_border=true" width="48%" />
-</p>
-
 ---
 
 ### 📬 Get In Touch
